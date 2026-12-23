@@ -1,66 +1,53 @@
 ![Abubakar Banner](banner.png)
-# ABUBAKAR
-### `Aspiring Software Developer | Building for the Future`
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Passionate+about+Technology;Exploring+Web+Development;Learning+Python+%26+JavaScript;Turning+Ideas+Into+Code" />
-</p>
+# Abubakar
+
+### Founder & Developer — 1QUANT
+**Beyond The Next Dimension**
+
+I build production software for real businesses — hotel management, e-commerce, developer platforms and free online tools. Every project below is completed and live.
 
 ---
 
-## `01` — Introduction
+## Completed Projects
 
-Hello! I'm **Abubakar**, an aspiring software developer with a strong interest in technology, programming, and digital innovation.
+| Project | What it is | Live |
+|---|---|---|
+| **1QUANT** | Developer company building AI, software, web and apps for real businesses | [1quant.dev](https://1quant.dev) |
+| **StayNexa** | Cloud hotel PMS — reservations, front desk, housekeeping, billing, POS, guest services and AI hotel manager | [staynexa.tech](https://staynexa.tech) |
+| **ShodhKashur** | Complete online store for Kashmiri products — catalogue, cart, prepaid checkout, order management and admin panel | [shodhkashur.com](https://shodhkashur.com) |
+| **1QTools** | 57 free browser-based online tools — image, PDF, text, developer, calculator, video, audio and AI tools, no install or sign-up | [1qtools.com](https://1qtools.com) |
 
-I enjoy exploring how things work, developing new skills, and transforming creative ideas into functional digital experiences.
+> New completed projects are added to this list as they launch.
 
-My focus is on building a strong foundation in software development while continuously improving through practical projects and hands-on learning.
+---
 
-## `02` — Technical Arsenal
+## What I Build
 
-**Programming & Development**
+- **Business software** — dashboards, admin panels, billing and operations systems
+- **E-commerce** — stores with payments, orders and customer accounts
+- **Web platforms** — fast, secure, mobile-first websites and tools
+- **AI features** — practical automation inside real products
+
+## Tech Stack
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python" />
+  <img src="https://skillicons.dev/icons?i=rust,ts,js,html,css,python,sqlite,nginx,linux,git,github" />
 </p>
 
-**Development Tools**
+**Rust · TypeScript · JavaScript · HTML/CSS · Python · SQLite · Nginx · Linux**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode" />
-</p>
+## Engineering Standard
 
-## `03` — What I'm Working On
-
-- Developing modern and responsive web interfaces.
-- Strengthening JavaScript and Python fundamentals.
-- Exploring software development concepts.
-- Building practical projects to improve my skills.
-- Learning efficient development workflows.
-
-## `04` — GitHub Insights
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=wabubakar&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" width="48%" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=wabubakar&layout=compact&theme=tokyonight&hide_border=true" width="48%" />
-</p>
-
-## `05` — My Philosophy
-
-> "Great software is built through curiosity, consistency, and the courage to keep learning."
-
-## `06` — Find Me Online
-
-<p align="left">
-  <a href="https://github.com/wabubakar">
-    <img src="https://img.shields.io/badge/GitHub-wabubakar-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-</p>
+- Production-first: real functionality, no placeholder features
+- Security by design: server-side protection, hardened deployments
+- Mobile-first, professional UI on every screen
+- English-only product interfaces
 
 ---
 
 <p align="center">
-  <b>DESIGN. DEVELOP. LEARN. EVOLVE.</b>
+  <b>DESIGN. DEVELOP. DEPLOY. EVOLVE.</b>
   <br/>
-  <sub>Thanks for visiting my digital workspace.</sub>
+  <sub>1QUANT — Beyond The Next Dimension · <a href="https://1quant.dev">1quant.dev</a></sub>
 </p>
